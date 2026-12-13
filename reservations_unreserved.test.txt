@@ -1,0 +1,15 @@
+# verify logged-in users with no bookings get "no reservations" message
+
+# commands to execute:
+create user1 user1 100
+login user1 user1
+reservations
+quit
+*
+
+# expected output:
+Created user user1
+Logged in as user1
+No reservations found
+Goodbye
+*

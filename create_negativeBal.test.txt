@@ -1,0 +1,11 @@
+# check we can't make user with negative starting balance
+
+# commands to execute:
+create user1 user1 -100
+quit
+*
+
+# expected output:
+Failed to create user
+Goodbye
+*

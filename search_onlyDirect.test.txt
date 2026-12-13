@@ -1,0 +1,24 @@
+# verifies that direct-only flag forbids all indirect itineraries
+
+# commands to execute:
+search "Austin, TX" "Seattle, WA" 1 15 8
+quit
+*
+
+# expected output:
+Itinerary 0: 1 flight(s), 251 minutes
+    ID:270298 Day:15 Carrier:AS CarrierNum:505 Origin:'Austin, TX' Dest:'Seattle, WA' Duration:251 Capacity:149 Price:536
+Itinerary 1: 1 flight(s), 257 minutes
+    ID:271817 Day:15 Carrier:DL CarrierNum:831 Origin:'Austin, TX' Dest:'Seattle, WA' Duration:257 Capacity:153 Price:465
+Itinerary 2: 1 flight(s), 260 minutes
+    ID:269938 Day:15 Carrier:AS CarrierNum:313 Origin:'Austin, TX' Dest:'Seattle, WA' Duration:260 Capacity:222 Price:532
+Itinerary 3: 1 flight(s), 263 minutes
+    ID:270465 Day:15 Carrier:AS CarrierNum:595 Origin:'Austin, TX' Dest:'Seattle, WA' Duration:263 Capacity:48 Price:214
+Itinerary 4: 1 flight(s), 264 minutes
+    ID:270378 Day:15 Carrier:AS CarrierNum:723 Origin:'Austin, TX' Dest:'Seattle, WA' Duration:264 Capacity:149 Price:169
+Itinerary 5: 1 flight(s), 282 minutes
+    ID:271513 Day:15 Carrier:DL CarrierNum:780 Origin:'Austin, TX' Dest:'Seattle, WA' Duration:282 Capacity:133 Price:399
+Itinerary 6: 1 flight(s), 292 minutes
+    ID:271529 Day:15 Carrier:DL CarrierNum:739 Origin:'Austin, TX' Dest:'Seattle, WA' Duration:292 Capacity:133 Price:125
+Goodbye
+*

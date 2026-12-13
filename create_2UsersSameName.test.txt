@@ -1,0 +1,32 @@
+# Two terminals try to create the same username at the same time. Only one should succeed.
+
+# Commands executed in terminal 1
+create user1 user1 100
+quit
+*
+
+# Possible output: Terminal 1 creates the user
+Created user user1
+Goodbye
+|
+
+# Possible output: Terminal 1 fails to create the user (Terminal 2 created it first)
+Failed to create user
+Goodbye
+*
+
+##################### Concurrently executed commands: #####################
+# Terminal 2
+create user1 user1 100
+quit
+*
+
+# Possible output: Terminal 2 creates the user
+Created user user1
+Goodbye
+|
+
+# Possible output: Terminal 2 fails to create the user (Terminal 1 created it first)
+Failed to create user
+Goodbye
+*

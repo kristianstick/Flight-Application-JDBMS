@@ -1,0 +1,11 @@
+# verify we can't pay for reservation when not logged in
+
+# commands to execute:
+pay 1
+quit
+*
+
+# expected output:
+Cannot pay, not logged in
+Goodbye
+*

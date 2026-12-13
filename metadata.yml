@@ -1,0 +1,12 @@
+---
+:id: 450936870
+:submitters:
+- :name: Kristian Stickelmaier
+  :email: kstick22@uw.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2026-11-22 08:21:14.980348000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2026-11-22 00:21:14.980348000 Z
+:status: processed
+:score: 214.0

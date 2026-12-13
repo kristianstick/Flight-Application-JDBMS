@@ -1,0 +1,20 @@
+# verify that users can't have two itineraries booked on the same day
+
+# commands to execute:
+create user1 user1 100000
+login user1 user1
+search "Seattle, WA" "Boston, MA" 1 1 1
+book 0
+book 0
+quit
+*
+
+# expected output:
+Created user user1
+Logged in as user1
+Itinerary 0: 1 flight(s), 299 minutes
+    ID:3607 Day:1 Carrier:AS CarrierNum:306 Origin:'Seattle, WA' Dest:'Boston, MA' Duration:299 Capacity:48 Price:555
+Booked flight(s), reservation ID: 1
+You cannot book two flights in the same day
+Goodbye
+*
